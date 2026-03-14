@@ -1,0 +1,20 @@
+{
+  "fields": {
+    "pan_number": [
+      "\\b[A-Z]{5}\\d{4}[A-Z]\\b"
+    ],
+    "dob": [
+      "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b"
+    ]
+  },
+  "validation": {
+    "required": [
+      "pan_number"
+    ],
+    "patterns": {
+      "pan_number": [
+        "[A-Z]{5}\\d{4}[A-Z]"
+      ]
+    }
+  }
+}

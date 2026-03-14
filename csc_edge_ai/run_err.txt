@@ -1,0 +1,1 @@
+E:\anaconda3\python.exe: can't open file 'c:\\Users\\Shrishti\\OneDrive\\Desktop\\csc': [Errno 2] No such file or directory

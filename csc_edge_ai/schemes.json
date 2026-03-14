@@ -1,0 +1,24 @@
+{
+  "pm_kisan": {
+    "aadhaar": {
+      "required": ["aadhaar_number", "year_of_birth"],
+      "patterns": {
+        "aadhaar_number": ["\\d{12}"]
+      }
+    },
+    "income": {
+      "required": ["certificate_number"],
+      "min_length": {
+        "certificate_number": 8
+      }
+    }
+  },
+  "pension": {
+    "aadhaar": {
+      "required": ["aadhaar_number", "dob"],
+      "patterns": {
+        "aadhaar_number": ["\\d{12}"]
+      }
+    }
+  }
+}

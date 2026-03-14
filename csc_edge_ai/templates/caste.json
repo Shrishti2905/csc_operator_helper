@@ -1,0 +1,18 @@
+{
+  "fields": {
+    "certificate_number": [
+      "\\b\\d{6,12}\\b"
+    ],
+    "issue_date": [
+      "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b"
+    ]
+  },
+  "validation": {
+    "required": [
+      "certificate_number"
+    ],
+    "min_length": {
+      "certificate_number": 6
+    }
+  }
+}
