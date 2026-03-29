@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Optional
 from threading import Event
+import sys
 
 import pyaudio
 from vosk import KaldiRecognizer, Model
@@ -63,6 +64,13 @@ def listen_loop(
     stream.start_stream()
     print("Voice assistant ready. Speak Hindi or English.")
 
+    def _safe_print_user(text: str) -> None:
+        try:
+            print("User:", text)
+        except UnicodeEncodeError:
+            safe = text.encode("ascii", errors="backslashreplace").decode("ascii")
+            print("User:", safe)
+
     try:
         while True:
             if stop_event and stop_event.is_set():
@@ -72,7 +80,7 @@ def listen_loop(
                 result = json.loads(recognizer.Result())
                 text = result.get("text", "").strip()
                 if text:
-                    print("User:", text)
+                    _safe_print_user(text)
                     on_text(text)
     except KeyboardInterrupt:
         print("Stopping voice assistant.")

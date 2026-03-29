@@ -1,0 +1,7 @@
+vosk
+pyaudio
+pyttsx3
+requests
+opencv-python
+pytesseract
+Pillow

@@ -1,0 +1,6 @@
+{
+  "base_url": "https://example.gov.api",
+  "api_key": "DEMO_KEY",
+  "mock_mode": true,
+  "timeout_seconds": 5
+}

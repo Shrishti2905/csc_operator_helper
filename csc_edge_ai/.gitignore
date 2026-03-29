@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Runtime artifacts
+*.db
+chat_history.log
+run_err.txt
+run_out.txt
+extracted/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Nested sample repo
+speech_engine/

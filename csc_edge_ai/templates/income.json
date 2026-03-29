@@ -11,6 +11,14 @@
     "required": [
       "certificate_number"
     ],
+    "patterns": {
+      "certificate_number": [
+        "\\d{6,12}"
+      ],
+      "issue_date": [
+        "\\b\\d{2}[/-]\\d{2}[/-]\\d{4}\\b"
+      ]
+    },
     "min_length": {
       "certificate_number": 6
     }
